@@ -4,8 +4,8 @@ import { Toaster } from "@/components/ui/toaster"
 import { cn } from '@/lib/utils';
 
 export const metadata: Metadata = {
-  title: 'Sinhala AI Mitraya',
-  description: 'Your friendly AI assistant in Sinhala',
+  title: 'Personal AI Assistant',
+  description: 'Your personal AI assistant',
 };
 
 export default function RootLayout({

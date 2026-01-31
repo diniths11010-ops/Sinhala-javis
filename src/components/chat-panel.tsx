@@ -91,7 +91,7 @@ export function ChatPanel() {
   return (
     <div className="flex flex-1 flex-col h-full">
       <ChatMessages messages={messages} isLoading={isLoading} />
-      <div className="p-4 border-t bg-background">
+      <div className="p-4 border-t">
         <ChatInput onSendMessage={handleSendMessage} isLoading={isLoading} />
       </div>
     </div>

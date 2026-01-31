@@ -75,7 +75,7 @@ export function ChatMessage({ message, isTyping = false }: ChatMessageProps) {
       <div className={cn('flex flex-col gap-2 max-w-[80%]', isAssistant ? 'items-start' : 'items-end')}>
         <div className={cn(
           'rounded-lg p-3 text-sm shadow-sm',
-          isAssistant ? 'bg-muted' : 'bg-primary text-primary-foreground'
+          isAssistant ? 'bg-card border' : 'bg-primary text-primary-foreground'
         )}>
           {isTyping ? (
             <div className="flex items-center justify-center p-2">

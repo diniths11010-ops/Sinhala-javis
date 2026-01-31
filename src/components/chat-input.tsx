@@ -142,7 +142,7 @@ export function ChatInput({ onSendMessage, isLoading }: ChatInputProps) {
           </Tooltip>
           <Tooltip>
             <TooltipTrigger asChild>
-              <Button type="submit" size="icon" disabled={isLoading || (!input.trim() && !file)}>
+              <Button type="submit" size="icon" disabled={isLoading || (!input.trim() && !file)} className="rounded-full">
                 {isLoading ? <LoaderCircle className="h-4 w-4 animate-spin" /> : <Send className="h-4 w-4" />}
                 <span className="sr-only">Send message</span>
               </Button>
