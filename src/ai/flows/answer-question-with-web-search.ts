@@ -26,22 +26,24 @@ export async function answerQuestionWithWebSearch(input: AnswerQuestionWithWebSe
   return answerQuestionWithWebSearchFlow(input);
 }
 
-const webSearchTool = ai.defineTool({
-  name: 'webSearch',
-  description: 'Performs a web search and returns the results.',
-  inputSchema: z.object({
-    query: z.string().describe('The search query to use.'),
-  }),
-  outputSchema: z.array(z.string()).describe('The search results.'),
-  async run(input) {
+const webSearchTool = ai.defineTool(
+  {
+    name: 'webSearch',
+    description: 'Performs a web search and returns the results.',
+    inputSchema: z.object({
+      query: z.string().describe('The search query to use.'),
+    }),
+    outputSchema: z.array(z.string()).describe('The search results.'),
+  },
+  async input => {
     // In a real application, this would call a web search API.
     // For this example, we'll just return some dummy results.
     return [
       `Search result 1 for ${input.query}`,
       `Search result 2 for ${input.query}`,
     ];
-  },
-});
+  }
+);
 
 const answerQuestionWithWebSearchPrompt = ai.definePrompt({
   name: 'answerQuestionWithWebSearchPrompt',
